@@ -1,0 +1,9 @@
+2026-06-15 15:57:29,005 - INFO - Starting recursive delete for Asset ID=3, UUID=56053469-84c7-4ee1-b635-f8fbaf8bb2bb, File=56053469-84c7-4ee1-b635-f8fbaf8bb2bb_Apple_Developer_Program_License_Agreement_854R8GJUBL.pdf
+2026-06-15 15:57:29,012 - INFO - Deleted physical file: storage\pdf\2026\06\15\56053469-84c7-4ee1-b635-f8fbaf8bb2bb_Apple_Developer_Program_License_Agreement_854R8GJUBL.pdf
+2026-06-15 15:57:29,036 - INFO - Deleted asset record from database: ID=3, UUID=56053469-84c7-4ee1-b635-f8fbaf8bb2bb
+2026-06-15 15:57:29,810 - INFO - Starting recursive delete for Asset ID=2, UUID=ea19b41e-1dbb-4d89-8e04-7044744cf55f, File=ea19b41e-1dbb-4d89-8e04-7044744cf55f_Apple_Developer_Program_License_Agreement_3438NDB36M.pdf
+2026-06-15 15:57:29,813 - INFO - Deleted physical file: storage\pdf\2026\06\15\ea19b41e-1dbb-4d89-8e04-7044744cf55f_Apple_Developer_Program_License_Agreement_3438NDB36M.pdf
+2026-06-15 15:57:29,823 - INFO - Deleted asset record from database: ID=2, UUID=ea19b41e-1dbb-4d89-8e04-7044744cf55f
+2026-06-15 15:57:30,321 - INFO - Starting recursive delete for Asset ID=1, UUID=0de272e8-5efd-4342-be78-fca4ff695e1a, File=0de272e8-5efd-4342-be78-fca4ff695e1a_qrcode.png
+2026-06-15 15:57:30,323 - INFO - Deleted physical file: storage\qr\2026\06\15\0de272e8-5efd-4342-be78-fca4ff695e1a_qrcode.png
+2026-06-15 15:57:30,333 - INFO - Deleted asset record from database: ID=1, UUID=0de272e8-5efd-4342-be78-fca4ff695e1a
