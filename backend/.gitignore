@@ -1,0 +1,35 @@
+# --- Python Bytecode and Caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Environment Secrets (Do not commit) ---
+.env
+.env.*
+!.env.example
+
+# --- Databases ---
+db.sqlite3
+db.sqlite3-journal
+*.db
+*.sqlite
+
+# --- Logs ---
+*.log
+mig_log.txt
+
+# --- Dynamic Uploads and Local Storage ---
+# Ignore all files inside the storage folders, but allow committing .gitkeep files to preserve folder structure
+storage/**/*
+!storage/**/.gitkeep
